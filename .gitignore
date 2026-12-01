@@ -1,0 +1,15 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (downloaded automatically by torchvision)
+data/
+
+# macOS
+.DS_Store
